@@ -10,5 +10,17 @@
       "sha256": "3f2c4d404886d3ac4a45af1fc52e9b20006ab06ad6493809b892ada072590e65"
     }
   ],
-  "branches": []
+  "branches": [
+    {
+      "name": "feat-28/11/26-gestion-playlists",
+      "build": {
+        "versionCode": 1002300,
+        "versionName": "0.6.21+23.1",
+        "branch": "feat-28/11/26-gestion-playlists",
+        "builtAt": "2026-11-28T16:22:21Z",
+        "url": "https://github.com/GPT-mobile-projects/orbit-audio-updates/releases/download/orbit-1002300/ORBIT-Audio-1002300-arm64.apk",
+        "sha256": "42f6ea10bbd61a7ae792a9f5ef3a07a25e9addb77eeb17bfe4084692b8bc1f8c"
+      }
+    }
+  ]
 }
