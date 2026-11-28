@@ -1,0 +1,122 @@
+name: Android APK CI
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-apk:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+
+      - name: Detect Gradle wrapper
+        id: gradle
+        shell: bash
+        run: |
+          if [ -f "./gradlew" ]; then
+            echo "present=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "present=false" >> "$GITHUB_OUTPUT"
+            echo "No gradlew yet: CI is installed. Push an Android Gradle project, then run this workflow manually."
+          fi
+
+      - name: Set up JDK 17
+        if: steps.gradle.outputs.present == 'true'
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Set up Android SDK
+        if: steps.gradle.outputs.present == 'true'
+        uses: android-actions/setup-android@v4
+
+      - name: Set up Gradle cache
+        if: steps.gradle.outputs.present == 'true'
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          validate-wrappers: false
+
+      - name: Build debug and release APKs
+        if: steps.gradle.outputs.present == 'true'
+        shell: bash
+        run: |
+          chmod +x ./gradlew
+          ./gradlew --no-daemon assembleDebug assembleRelease
+
+      - name: Sign every APK with stable repository key
+        if: steps.gradle.outputs.present == 'true'
+        shell: bash
+        env:
+          ANDROID_KEYSTORE_BASE64: "${{ secrets.ANDROID_KEYSTORE_BASE64 }}"
+          ANDROID_KEYSTORE_PASSWORD: "${{ secrets.ANDROID_KEYSTORE_PASSWORD }}"
+          ANDROID_KEY_ALIAS: "${{ secrets.ANDROID_KEY_ALIAS }}"
+          ANDROID_KEY_PASSWORD: "${{ secrets.ANDROID_KEY_PASSWORD }}"
+        run: |
+          set -euo pipefail
+          for variable in ANDROID_KEYSTORE_BASE64 ANDROID_KEYSTORE_PASSWORD ANDROID_KEY_ALIAS ANDROID_KEY_PASSWORD; do
+            if [[ -z "$(printenv "$variable")" ]]; then
+              echo "::error::Missing signing secret: $variable"
+              exit 1
+            fi
+          done
+
+          KEYSTORE="$RUNNER_TEMP/better-github-signing.p12"
+          trap 'rm -f "$KEYSTORE"' EXIT
+          printf '%s' "$ANDROID_KEYSTORE_BASE64" | base64 --decode > "$KEYSTORE"
+          chmod 600 "$KEYSTORE"
+          keytool -list -storetype PKCS12 -keystore "$KEYSTORE" -storepass "$ANDROID_KEYSTORE_PASSWORD" -alias "$ANDROID_KEY_ALIAS" > /dev/null
+
+          APKSIGNER="$(find "$ANDROID_HOME/build-tools" -maxdepth 2 -type f -name apksigner | sort -V | tail -n 1)"
+          test -x "$APKSIGNER"
+
+          COUNT=0
+          EXPECTED_SHA256=""
+          while IFS= read -r -d '' APK; do
+            COUNT=$((COUNT + 1))
+            TEMP_APK="$RUNNER_TEMP/better-github-input-$COUNT.apk"
+            FINAL_APK="$APK"
+            if [[ "$APK" == *-unsigned.apk ]]; then
+              FINAL_APK="$(printf '%s' "$APK" | sed 's/-unsigned\.apk$/.apk/')"
+            fi
+            mv "$APK" "$TEMP_APK"
+            "$APKSIGNER" sign \
+              --ks "$KEYSTORE" \
+              --ks-type PKCS12 \
+              --ks-key-alias "$ANDROID_KEY_ALIAS" \
+              --ks-pass env:ANDROID_KEYSTORE_PASSWORD \
+              --key-pass env:ANDROID_KEY_PASSWORD \
+              --out "$FINAL_APK" \
+              "$TEMP_APK"
+            rm -f "$TEMP_APK"
+
+            VERIFY_OUTPUT="$("$APKSIGNER" verify --verbose --print-certs "$FINAL_APK")"
+            printf '%s\n' "$VERIFY_OUTPUT"
+            CERT_SHA256="$(printf '%s\n' "$VERIFY_OUTPUT" | sed -n 's/^Signer #1 certificate SHA-256 digest: //p' | head -n 1)"
+            if [[ -z "$CERT_SHA256" ]]; then
+              echo "::error::Cannot determine signing certificate for $FINAL_APK"
+              exit 1
+            fi
+            if [[ -n "$EXPECTED_SHA256" && "$EXPECTED_SHA256" != "$CERT_SHA256" ]]; then
+              echo "::error::APK certificates differ within the same build."
+              exit 1
+            fi
+            EXPECTED_SHA256="$CERT_SHA256"
+            echo "Stable-signed APK: $FINAL_APK (certificate SHA-256: $CERT_SHA256)"
+          done < <(find . -type f -path '*/build/outputs/apk/*' -name '*.apk' -print0 | sort -z)
+          if [[ "$COUNT" -eq 0 ]]; then
+            echo "::error::No APK found to sign."
+            exit 1
+          fi
+
+      - name: Upload stable-signed APKs
+        if: steps.gradle.outputs.present == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: android-apk-${{ github.run_number }}
+          path: '**/build/outputs/apk/**/*.apk'
+          if-no-files-found: error
