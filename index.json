@@ -39,6 +39,17 @@
       }
     },
     {
+      "name": "bug-30/11/26-fluidite-listes-a23",
+      "build": {
+        "versionCode": 1003400,
+        "versionName": "0.6.21+34.1",
+        "branch": "bug-30/11/26-fluidite-listes-a23",
+        "builtAt": "2026-11-30T16:58:07Z",
+        "url": "https://github.com/GPT-mobile-projects/orbit-audio-updates/releases/download/orbit-1003400/ORBIT-Audio-1003400-arm64.apk",
+        "sha256": "fcbda4e347cbecc61df4e34272a7a6a709bcd44ffca0f6d6287c644fe5836ab5"
+      }
+    },
+    {
       "name": "feat-28/11/26-gestion-playlists",
       "build": {
         "versionCode": 1002400,
