@@ -99,6 +99,17 @@
       }
     },
     {
+      "name": "feature/imported-collection-favorites",
+      "build": {
+        "versionCode": 1004900,
+        "versionName": "0.6.21+49.1",
+        "branch": "feature/imported-collection-favorites",
+        "builtAt": "2026-12-01T15:59:34Z",
+        "url": "https://github.com/GPT-mobile-projects/orbit-audio-updates/releases/download/orbit-1004900/ORBIT-Audio-1004900-arm64.apk",
+        "sha256": "03f0619001a5e91635c26fdf00cfab8295f61d4d69efe36e62b637c61429d2ee"
+      }
+    },
+    {
       "name": "perf/a23-economie-energie",
       "build": {
         "versionCode": 1003300,
