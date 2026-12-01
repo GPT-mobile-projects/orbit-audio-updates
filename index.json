@@ -58,6 +58,17 @@
       }
     },
     {
+      "name": "bug-01/12/26-ocr-listes-vinyle",
+      "build": {
+        "versionCode": 1004600,
+        "versionName": "0.6.21+46.1",
+        "branch": "bug-01/12/26-ocr-listes-vinyle",
+        "builtAt": "2026-12-01T14:28:37Z",
+        "url": "https://github.com/GPT-mobile-projects/orbit-audio-updates/releases/download/orbit-1004600/ORBIT-Audio-1004600-arm64.apk",
+        "sha256": "a017de6b4605ca9afe6dccbf6ea2457a4c862ed9713716eef86f96f172083351"
+      }
+    },
+    {
       "name": "bug-30/11/26-fluidite-listes-a23",
       "build": {
         "versionCode": 1003600,
