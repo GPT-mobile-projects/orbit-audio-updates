@@ -38,12 +38,12 @@
     {
       "name": "amelioration-ocr-vinyle",
       "build": {
-        "versionCode": 1004400,
-        "versionName": "0.6.21+44.1",
+        "versionCode": 1004500,
+        "versionName": "0.6.21+45.1",
         "branch": "amelioration-ocr-vinyle",
-        "builtAt": "2026-12-01T10:43:44Z",
-        "url": "https://github.com/GPT-mobile-projects/orbit-audio-updates/releases/download/orbit-1004400/ORBIT-Audio-1004400-arm64.apk",
-        "sha256": "e9a6be18ac2e6b965996005ec0b0a3c88ffeaddf1028abd98b9282c74f3d43c9"
+        "builtAt": "2026-12-01T11:35:54Z",
+        "url": "https://github.com/GPT-mobile-projects/orbit-audio-updates/releases/download/orbit-1004500/ORBIT-Audio-1004500-arm64.apk",
+        "sha256": "a7c893685e4adb472c2dc0004220c4d5ce587c5e41cffac2dcfce4bbbfadd767"
       }
     },
     {
