@@ -36,6 +36,17 @@
   ],
   "branches": [
     {
+      "name": "amelioration-ocr-vinyle",
+      "build": {
+        "versionCode": 1003800,
+        "versionName": "0.6.21+38.1",
+        "branch": "amelioration-ocr-vinyle",
+        "builtAt": "2026-12-01T00:58:46Z",
+        "url": "https://github.com/GPT-mobile-projects/orbit-audio-updates/releases/download/orbit-1003800/ORBIT-Audio-1003800-arm64.apk",
+        "sha256": "3edccf3d4da73532c3207b1d07e7174ae9abc22bb9b92f2e1a66a2399debea5b"
+      }
+    },
+    {
       "name": "amelioration-propositions-audio",
       "build": {
         "versionCode": 1003100,
