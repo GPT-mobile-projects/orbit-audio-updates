@@ -140,6 +140,17 @@
       }
     },
     {
+      "name": "feat-02/12/26-recherches-ytdlp-paralleles",
+      "build": {
+        "versionCode": 1005500,
+        "versionName": "0.6.21+55.1",
+        "branch": "feat-02/12/26-recherches-ytdlp-paralleles",
+        "builtAt": "2026-12-02T10:06:12Z",
+        "url": "https://github.com/GPT-mobile-projects/orbit-audio-updates/releases/download/orbit-1005500/ORBIT-Audio-1005500-arm64.apk",
+        "sha256": "06a635a81dbe968f0e063da0e2ad16421b065b6c623d422172d634c64ead9bea"
+      }
+    },
+    {
       "name": "feat-28/11/26-gestion-playlists",
       "build": {
         "versionCode": 1002400,
