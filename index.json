@@ -96,6 +96,17 @@
       }
     },
     {
+      "name": "bug-02/12/26-fiabilite-propositions",
+      "build": {
+        "versionCode": 1006100,
+        "versionName": "0.6.21+61.1",
+        "branch": "bug-02/12/26-fiabilite-propositions",
+        "builtAt": "2026-12-02T23:07:37Z",
+        "url": "https://github.com/GPT-mobile-projects/orbit-audio-updates/releases/download/orbit-1006100/ORBIT-Audio-1006100-arm64.apk",
+        "sha256": "fce51f97570e51db7ac1554b718c05bd056f0db9cffd604cd5932c9a97da5f22"
+      }
+    },
+    {
       "name": "bug-02/12/26-focus-audio-casque",
       "build": {
         "versionCode": 1005700,
