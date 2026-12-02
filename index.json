@@ -129,6 +129,17 @@
       }
     },
     {
+      "name": "feat-02/12/26-journal-propositions-2",
+      "build": {
+        "versionCode": 1005601,
+        "versionName": "0.6.21+56.2",
+        "branch": "feat-02/12/26-journal-propositions-2",
+        "builtAt": "2026-12-02T11:07:49Z",
+        "url": "https://github.com/GPT-mobile-projects/orbit-audio-updates/releases/download/orbit-1005601/ORBIT-Audio-1005601-arm64.apk",
+        "sha256": "031fab31ffda0cc90a62ca5f945ba77993302dc515347935788883b9e7d2f1fb"
+      }
+    },
+    {
       "name": "feat-02/12/26-propositions-miniatures-lecture",
       "build": {
         "versionCode": 1005300,
