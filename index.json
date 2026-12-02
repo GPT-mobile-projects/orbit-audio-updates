@@ -173,6 +173,17 @@
       }
     },
     {
+      "name": "feat-02/12/26-refonte-propositions-musicales",
+      "build": {
+        "versionCode": 1005800,
+        "versionName": "0.6.21+58.1",
+        "branch": "feat-02/12/26-refonte-propositions-musicales",
+        "builtAt": "2026-12-02T14:23:07Z",
+        "url": "https://github.com/GPT-mobile-projects/orbit-audio-updates/releases/download/orbit-1005800/ORBIT-Audio-1005800-arm64.apk",
+        "sha256": "516da8bc247f25771b06780a41890e21c43a08839da3395ea9fd05f77d951cd9"
+      }
+    },
+    {
       "name": "feat-28/11/26-gestion-playlists",
       "build": {
         "versionCode": 1002400,
