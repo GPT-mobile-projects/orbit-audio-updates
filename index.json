@@ -118,6 +118,17 @@
       }
     },
     {
+      "name": "feat-02/12/26-actions-bibliotheque",
+      "build": {
+        "versionCode": 1005400,
+        "versionName": "0.6.21+54.1",
+        "branch": "feat-02/12/26-actions-bibliotheque",
+        "builtAt": "2026-12-02T09:16:06Z",
+        "url": "https://github.com/GPT-mobile-projects/orbit-audio-updates/releases/download/orbit-1005400/ORBIT-Audio-1005400-arm64.apk",
+        "sha256": "7973d55ad962e1983fc52459c5a3d37a3b3d603339391db7906704549348e2e0"
+      }
+    },
+    {
       "name": "feat-02/12/26-propositions-miniatures-lecture",
       "build": {
         "versionCode": 1005300,
