@@ -151,6 +151,17 @@
       }
     },
     {
+      "name": "feat-02/12/26-parallelisation-propositions",
+      "build": {
+        "versionCode": 1005901,
+        "versionName": "0.6.21+59.2",
+        "branch": "feat-02/12/26-parallelisation-propositions",
+        "builtAt": "2026-12-02T15:48:18Z",
+        "url": "https://github.com/GPT-mobile-projects/orbit-audio-updates/releases/download/orbit-1005901/ORBIT-Audio-1005901-arm64.apk",
+        "sha256": "9c5bdecf7057461b4a920a088b77ff174a4627a3b1ba43735fc38bce476ecb44"
+      }
+    },
+    {
       "name": "feat-02/12/26-propositions-miniatures-lecture",
       "build": {
         "versionCode": 1005300,
