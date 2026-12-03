@@ -137,6 +137,17 @@
       }
     },
     {
+      "name": "bug-03/12/26-telechargement-youtube",
+      "build": {
+        "versionCode": 1006500,
+        "versionName": "0.6.22+65.1",
+        "branch": "bug-03/12/26-telechargement-youtube",
+        "builtAt": "2026-12-03T16:34:57Z",
+        "url": "https://github.com/GPT-mobile-projects/orbit-audio-updates/releases/download/orbit-1006500/ORBIT-Audio-1006500-arm64.apk",
+        "sha256": "9b0468349dd75bf2b8d02023dd4bf225a2e07fa49285787f62416a6bfd2585dc"
+      }
+    },
+    {
       "name": "bug-30/11/26-fluidite-listes-a23",
       "build": {
         "versionCode": 1003600,
