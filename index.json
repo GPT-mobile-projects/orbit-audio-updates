@@ -249,12 +249,12 @@
     {
       "name": "feat-03/12/26-gestion-des-propositions",
       "build": {
-        "versionCode": 1006400,
-        "versionName": "0.6.22+64.1",
+        "versionCode": 1006600,
+        "versionName": "0.6.22+66.1",
         "branch": "feat-03/12/26-gestion-des-propositions",
-        "builtAt": "2026-12-03T16:03:26Z",
-        "url": "https://github.com/GPT-mobile-projects/orbit-audio-updates/releases/download/orbit-1006400/ORBIT-Audio-1006400-arm64.apk",
-        "sha256": "d7c6f5eb7ea8eb46e168da9e8aa5eac1cf36fc46a5d5f7064ac0a16d776b3277"
+        "builtAt": "2026-12-03T17:20:47Z",
+        "url": "https://github.com/GPT-mobile-projects/orbit-audio-updates/releases/download/orbit-1006600/ORBIT-Audio-1006600-arm64.apk",
+        "sha256": "6ea24af359caaf82729a632b158e03deba49f6cd5303ec5452961c0f65347afa"
       }
     },
     {
