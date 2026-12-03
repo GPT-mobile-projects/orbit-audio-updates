@@ -159,6 +159,17 @@
       }
     },
     {
+      "name": "docs-03/12/26-version-developpement",
+      "build": {
+        "versionCode": 1006700,
+        "versionName": "0.6.22+67.1",
+        "branch": "docs-03/12/26-version-developpement",
+        "builtAt": "2026-12-03T17:50:41Z",
+        "url": "https://github.com/GPT-mobile-projects/orbit-audio-updates/releases/download/orbit-1006700/ORBIT-Audio-1006700-arm64.apk",
+        "sha256": "95a9d3eae7c08e6b076e18a2d57fa91b8ec875401c94014db6c9d67e82dd2dec"
+      }
+    },
+    {
       "name": "feat-01/12/26-telechargement-playlist-youtube",
       "build": {
         "versionCode": 1005000,
