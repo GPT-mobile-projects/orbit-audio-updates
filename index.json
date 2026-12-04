@@ -277,6 +277,17 @@
       }
     },
     {
+      "name": "feat-04/12/26-import-et-suppression-playlists",
+      "build": {
+        "versionCode": 1006900,
+        "versionName": "0.6.23+69.1",
+        "branch": "feat-04/12/26-import-et-suppression-playlists",
+        "builtAt": "2026-12-04T22:33:43Z",
+        "url": "https://github.com/GPT-mobile-projects/orbit-audio-updates/releases/download/orbit-1006900/ORBIT-Audio-1006900-arm64.apk",
+        "sha256": "5f9d0f6ff0cfe276190617afc6facddc0c4970de2d8bc89408b8bf796e7cde79"
+      }
+    },
+    {
       "name": "feat-28/11/26-gestion-playlists",
       "build": {
         "versionCode": 1002400,
