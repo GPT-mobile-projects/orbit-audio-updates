@@ -299,6 +299,17 @@
       }
     },
     {
+      "name": "feat-05/12/26-guide-defilement-automatique",
+      "build": {
+        "versionCode": 1007200,
+        "versionName": "0.6.23+72.1",
+        "branch": "feat-05/12/26-guide-defilement-automatique",
+        "builtAt": "2026-12-05T10:19:03Z",
+        "url": "https://github.com/GPT-mobile-projects/orbit-audio-updates/releases/download/orbit-1007200/ORBIT-Audio-1007200-arm64.apk",
+        "sha256": "a9917db9d073da31c79aa0592ee4673d41c725ec44f7b3b78630bb877563f290"
+      }
+    },
+    {
       "name": "feat-05/12/26-import-playlist-video",
       "build": {
         "versionCode": 1007000,
