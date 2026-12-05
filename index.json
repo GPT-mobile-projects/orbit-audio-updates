@@ -156,6 +156,17 @@
       }
     },
     {
+      "name": "bug-05/12/26-lecture-playlist-spotify",
+      "build": {
+        "versionCode": 1007400,
+        "versionName": "0.6.23+74.1",
+        "branch": "bug-05/12/26-lecture-playlist-spotify",
+        "builtAt": "2026-12-05T11:47:46Z",
+        "url": "https://github.com/GPT-mobile-projects/orbit-audio-updates/releases/download/orbit-1007400/ORBIT-Audio-1007400-arm64.apk",
+        "sha256": "5cb1c548bde9baa27590f72371dc3070c06117a6fe90cd7b8075279de40d06a8"
+      }
+    },
+    {
       "name": "bug-30/11/26-fluidite-listes-a23",
       "build": {
         "versionCode": 1003600,
