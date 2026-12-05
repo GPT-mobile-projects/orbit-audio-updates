@@ -307,6 +307,17 @@
       }
     },
     {
+      "name": "feat-05/12/26-choix-import",
+      "build": {
+        "versionCode": 1007700,
+        "versionName": "0.6.24+77.1",
+        "branch": "feat-05/12/26-choix-import",
+        "builtAt": "2026-12-05T22:14:55Z",
+        "url": "https://github.com/GPT-mobile-projects/orbit-audio-updates/releases/download/orbit-1007700/ORBIT-Audio-1007700-arm64.apk",
+        "sha256": "88981e09e55b237d22b7816dd73e032096e6379a07ed08ceb7cdd328a9b8bfd9"
+      }
+    },
+    {
       "name": "feat-05/12/26-creation-albums",
       "build": {
         "versionCode": 1007600,
