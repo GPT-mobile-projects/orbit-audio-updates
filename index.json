@@ -307,6 +307,17 @@
       }
     },
     {
+      "name": "feat-05/12/26-creation-albums",
+      "build": {
+        "versionCode": 1007600,
+        "versionName": "0.6.24+76.1",
+        "branch": "feat-05/12/26-creation-albums",
+        "builtAt": "2026-12-05T18:18:42Z",
+        "url": "https://github.com/GPT-mobile-projects/orbit-audio-updates/releases/download/orbit-1007600/ORBIT-Audio-1007600-arm64.apk",
+        "sha256": "a239cacc16eb9713c789bf444994d4903e137f0d5cb8e5c0f866342c00eb71f2"
+      }
+    },
+    {
       "name": "feat-05/12/26-defilement-automatique",
       "build": {
         "versionCode": 1007100,
