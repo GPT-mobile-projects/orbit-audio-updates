@@ -175,6 +175,17 @@
       }
     },
     {
+      "name": "bug-07/12/26-lecture-erreur-runtime",
+      "build": {
+        "versionCode": 1009100,
+        "versionName": "0.6.24+91.1",
+        "branch": "bug-07/12/26-lecture-erreur-runtime",
+        "builtAt": "2026-12-07T22:37:41Z",
+        "url": "https://github.com/GPT-mobile-projects/orbit-audio-updates/releases/download/orbit-1009100/ORBIT-Audio-1009100-arm64.apk",
+        "sha256": "4c9ac99c54112c6664b0459383d72b9f4c891220a44b5232a5b818b6b616566d"
+      }
+    },
+    {
       "name": "bug-07/12/26-metadonnees-audio-remplace",
       "build": {
         "versionCode": 1008100,
