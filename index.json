@@ -384,6 +384,17 @@
       }
     },
     {
+      "name": "feat-07/12/26-changer-audio-musiques",
+      "build": {
+        "versionCode": 1008000,
+        "versionName": "0.6.24+80.1",
+        "branch": "feat-07/12/26-changer-audio-musiques",
+        "builtAt": "2026-12-07T09:21:35Z",
+        "url": "https://github.com/GPT-mobile-projects/orbit-audio-updates/releases/download/orbit-1008000/ORBIT-Audio-1008000-arm64.apk",
+        "sha256": "316718620593e8b69bd3ffda58e262fcf0dd2a34c9ee81284d027b7dbb60a7ae"
+      }
+    },
+    {
       "name": "feat-28/11/26-gestion-playlists",
       "build": {
         "versionCode": 1002400,
