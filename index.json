@@ -186,6 +186,17 @@
       }
     },
     {
+      "name": "bug-07/12/26-restaurer-artiste-audio",
+      "build": {
+        "versionCode": 1008700,
+        "versionName": "0.6.24+87.1",
+        "branch": "bug-07/12/26-restaurer-artiste-audio",
+        "builtAt": "2026-12-07T15:27:06Z",
+        "url": "https://github.com/GPT-mobile-projects/orbit-audio-updates/releases/download/orbit-1008700/ORBIT-Audio-1008700-arm64.apk",
+        "sha256": "25654d4d1254d51bff094f6aa3343a05ef520fa6793cef0202bb2a3b0d2c048f"
+      }
+    },
+    {
       "name": "bug-07/12/26-restaurer-volets-parametres",
       "build": {
         "versionCode": 1008500,
