@@ -186,6 +186,17 @@
       }
     },
     {
+      "name": "bug-07/12/26-retour-accueil-parametres",
+      "build": {
+        "versionCode": 1008200,
+        "versionName": "0.6.24+82.1",
+        "branch": "bug-07/12/26-retour-accueil-parametres",
+        "builtAt": "2026-12-07T13:21:39Z",
+        "url": "https://github.com/GPT-mobile-projects/orbit-audio-updates/releases/download/orbit-1008200/ORBIT-Audio-1008200-arm64.apk",
+        "sha256": "ba917a0c82637732d1230603508f5905e965d63159995e997b9ff2ad3a610834"
+      }
+    },
+    {
       "name": "bug-30/11/26-fluidite-listes-a23",
       "build": {
         "versionCode": 1003600,
