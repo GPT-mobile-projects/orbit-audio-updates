@@ -186,6 +186,17 @@
       }
     },
     {
+      "name": "bug-07/12/26-restaurer-volets-parametres",
+      "build": {
+        "versionCode": 1008500,
+        "versionName": "0.6.24+85.1",
+        "branch": "bug-07/12/26-restaurer-volets-parametres",
+        "builtAt": "2026-12-07T15:10:36Z",
+        "url": "https://github.com/GPT-mobile-projects/orbit-audio-updates/releases/download/orbit-1008500/ORBIT-Audio-1008500-arm64.apk",
+        "sha256": "7566f5bac0d494db9cf19bf83a0965fd4cf05b16aa3e0294e27698a643862045"
+      }
+    },
+    {
       "name": "bug-07/12/26-retour-accueil-parametres",
       "build": {
         "versionCode": 1008200,
