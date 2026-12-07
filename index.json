@@ -417,6 +417,17 @@
       }
     },
     {
+      "name": "feat-07/12/26-stockage-audio-visible",
+      "build": {
+        "versionCode": 1008300,
+        "versionName": "0.6.24+83.1",
+        "branch": "feat-07/12/26-stockage-audio-visible",
+        "builtAt": "2026-12-07T14:31:34Z",
+        "url": "https://github.com/GPT-mobile-projects/orbit-audio-updates/releases/download/orbit-1008300/ORBIT-Audio-1008300-arm64.apk",
+        "sha256": "f046ff2843d1d332e2e46921ab9867d1ffec76627563469b7b5e108ddb5f62dd"
+      }
+    },
+    {
       "name": "feat-28/11/26-gestion-playlists",
       "build": {
         "versionCode": 1002400,
