@@ -175,6 +175,17 @@
       }
     },
     {
+      "name": "bug-07/12/26-metadonnees-audio-remplace",
+      "build": {
+        "versionCode": 1008100,
+        "versionName": "0.6.24+81.1",
+        "branch": "bug-07/12/26-metadonnees-audio-remplace",
+        "builtAt": "2026-12-07T10:27:53Z",
+        "url": "https://github.com/GPT-mobile-projects/orbit-audio-updates/releases/download/orbit-1008100/ORBIT-Audio-1008100-arm64.apk",
+        "sha256": "3d146ca39028d05372a21d4be5ec06e4eccd66220560daeb7363329bcfe62815"
+      }
+    },
+    {
       "name": "bug-30/11/26-fluidite-listes-a23",
       "build": {
         "versionCode": 1003600,
