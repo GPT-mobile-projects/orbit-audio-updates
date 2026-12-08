@@ -230,6 +230,17 @@
       }
     },
     {
+      "name": "bug-08/12/26-choisir-audio-import",
+      "build": {
+        "versionCode": 1009500,
+        "versionName": "0.6.24+95.1",
+        "branch": "bug-08/12/26-choisir-audio-import",
+        "builtAt": "2026-12-08T23:53:57Z",
+        "url": "https://github.com/GPT-mobile-projects/orbit-audio-updates/releases/download/orbit-1009500/ORBIT-Audio-1009500-arm64.apk",
+        "sha256": "a2aab74e6f2de2bad807498b72c276b0e9dff57a399b439722ddaa9f0edae548"
+      }
+    },
+    {
       "name": "bug-08/12/26-import-youtube-erreurs",
       "build": {
         "versionCode": 1009300,
