@@ -230,6 +230,17 @@
       }
     },
     {
+      "name": "bug-08/12/26-import-youtube-erreurs",
+      "build": {
+        "versionCode": 1009300,
+        "versionName": "0.6.24+93.1",
+        "branch": "bug-08/12/26-import-youtube-erreurs",
+        "builtAt": "2026-12-08T17:02:48Z",
+        "url": "https://github.com/GPT-mobile-projects/orbit-audio-updates/releases/download/orbit-1009300/ORBIT-Audio-1009300-arm64.apk",
+        "sha256": "9f09ff71ea63a1426a5c00a2de03ada7d78477b4996a44b09f0772350088985f"
+      }
+    },
+    {
       "name": "bug-30/11/26-fluidite-listes-a23",
       "build": {
         "versionCode": 1003600,
