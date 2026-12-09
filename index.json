@@ -263,6 +263,17 @@
       }
     },
     {
+      "name": "bug-09/12/26-migration-webm-albums",
+      "build": {
+        "versionCode": 1010100,
+        "versionName": "0.6.24+101.1",
+        "branch": "bug-09/12/26-migration-webm-albums",
+        "builtAt": "2026-12-09T11:30:31Z",
+        "url": "https://github.com/GPT-mobile-projects/orbit-audio-updates/releases/download/orbit-1010100/ORBIT-Audio-1010100-arm64.apk",
+        "sha256": "84d7706aa5b54291f388664af689c3f0e80f2770148fd3e85e911403b88313c2"
+      }
+    },
+    {
       "name": "bug-09/12/26-migration-webm-opus",
       "build": {
         "versionCode": 1009900,
