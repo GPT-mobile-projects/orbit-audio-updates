@@ -252,6 +252,17 @@
       }
     },
     {
+      "name": "bug-09/12/26-migration-audios",
+      "build": {
+        "versionCode": 1009700,
+        "versionName": "0.6.24+97.1",
+        "branch": "bug-09/12/26-migration-audios",
+        "builtAt": "2026-12-09T01:12:22Z",
+        "url": "https://github.com/GPT-mobile-projects/orbit-audio-updates/releases/download/orbit-1009700/ORBIT-Audio-1009700-arm64.apk",
+        "sha256": "54bce454c1c58cacd05a8e1c877df4af419c090bab19c066d624ad1aa9298e37"
+      }
+    },
+    {
       "name": "bug-30/11/26-fluidite-listes-a23",
       "build": {
         "versionCode": 1003600,
