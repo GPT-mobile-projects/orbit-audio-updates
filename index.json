@@ -263,6 +263,17 @@
       }
     },
     {
+      "name": "bug-09/12/26-migration-webm-opus",
+      "build": {
+        "versionCode": 1009900,
+        "versionName": "0.6.24+99.1",
+        "branch": "bug-09/12/26-migration-webm-opus",
+        "builtAt": "2026-12-09T10:58:51Z",
+        "url": "https://github.com/GPT-mobile-projects/orbit-audio-updates/releases/download/orbit-1009900/ORBIT-Audio-1009900-arm64.apk",
+        "sha256": "9c10289d6cc53ee1c54fda8b0c87a2a48032a6c2fa90df37b18bc914d8ab5fa1"
+      }
+    },
+    {
       "name": "bug-30/11/26-fluidite-listes-a23",
       "build": {
         "versionCode": 1003600,
