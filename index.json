@@ -507,12 +507,12 @@
     {
       "name": "feat-07/12/26-egaliseur-homogeneisation-volume",
       "build": {
-        "versionCode": 1010400,
-        "versionName": "0.6.24+104.1",
+        "versionCode": 1010601,
+        "versionName": "0.6.24+106.2",
         "branch": "feat-07/12/26-egaliseur-homogeneisation-volume",
-        "builtAt": "2026-12-09T11:44:06Z",
-        "url": "https://github.com/GPT-mobile-projects/orbit-audio-updates/releases/download/orbit-1010400/ORBIT-Audio-1010400-arm64.apk",
-        "sha256": "30898bdbb2d91311cad2769bf2b68ecfe3c14e477b8ea98fd2713d8df0bbf7df"
+        "builtAt": "2026-12-09T14:12:01Z",
+        "url": "https://github.com/GPT-mobile-projects/orbit-audio-updates/releases/download/orbit-1010601/ORBIT-Audio-1010601-arm64.apk",
+        "sha256": "e277d6ec6d3ecb41494e97c0144564ab605f0cc2d1e41a352df9bde1693e12fe"
       }
     },
     {
