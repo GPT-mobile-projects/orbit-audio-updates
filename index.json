@@ -549,6 +549,17 @@
       }
     },
     {
+      "name": "feat/dvd-ocr",
+      "build": {
+        "versionCode": 1011000,
+        "versionName": "0.6.24+110.1",
+        "branch": "feat/dvd-ocr",
+        "builtAt": "2026-12-10T10:25:04Z",
+        "url": "https://github.com/GPT-mobile-projects/orbit-audio-updates/releases/download/orbit-1011000/ORBIT-Audio-1011000-arm64.apk",
+        "sha256": "85c026559a597fc37a7cd41d7324aa83921d9eb6473d964aa29bee99002d9343"
+      }
+    },
+    {
       "name": "feature/imported-collection-favorites",
       "build": {
         "versionCode": 1004900,
