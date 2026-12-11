@@ -298,12 +298,12 @@
     {
       "name": "bug/playlists-audio-introuvable",
       "build": {
-        "versionCode": 1011800,
-        "versionName": "0.6.24+118.1",
+        "versionCode": 1011900,
+        "versionName": "0.6.24+119.1",
         "branch": "bug/playlists-audio-introuvable",
-        "builtAt": "2026-12-11T09:05:48Z",
-        "url": "https://github.com/GPT-mobile-projects/orbit-audio-updates/releases/download/orbit-1011800/ORBIT-Audio-1011800-arm64.apk",
-        "sha256": "603cb1dde08f40459cba0a0412eaeac87f960af387936dbf3a98211e7609fb80"
+        "builtAt": "2026-12-11T13:22:15Z",
+        "url": "https://github.com/GPT-mobile-projects/orbit-audio-updates/releases/download/orbit-1011900/ORBIT-Audio-1011900-arm64.apk",
+        "sha256": "dc0925af078d89324d0c832b5c0210009ba19699cae671fc712567a99970a685"
       }
     },
     {
