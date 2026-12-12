@@ -285,6 +285,17 @@
       }
     },
     {
+      "name": "bug-12/12/26-diagnostic-imports-youtube",
+      "build": {
+        "versionCode": 1012301,
+        "versionName": "0.6.24+123.2",
+        "branch": "bug-12/12/26-diagnostic-imports-youtube",
+        "builtAt": "2026-12-12T13:15:10Z",
+        "url": "https://github.com/GPT-mobile-projects/orbit-audio-updates/releases/download/orbit-1012301/ORBIT-Audio-1012301-arm64.apk",
+        "sha256": "cee043bff3eb3eb7d6b11c082d841a115800ff35963f743d7af2d869a58daeb1"
+      }
+    },
+    {
       "name": "bug-12/12/26-restaurer-journalisation",
       "build": {
         "versionCode": 1012100,
