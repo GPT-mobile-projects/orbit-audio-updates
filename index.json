@@ -318,6 +318,17 @@
       }
     },
     {
+      "name": "bug-14/12/26-maj-arriere-plan",
+      "build": {
+        "versionCode": 1012500,
+        "versionName": "0.6.24+125.1",
+        "branch": "bug-14/12/26-maj-arriere-plan",
+        "builtAt": "2026-12-14T18:38:18Z",
+        "url": "https://github.com/GPT-mobile-projects/orbit-audio-updates/releases/download/orbit-1012500/ORBIT-Audio-1012500-arm64.apk",
+        "sha256": "b45bca400759c11bb32c9a4a73a54afc452e908c0f85d58094ca60369da611ed"
+      }
+    },
+    {
       "name": "bug-30/11/26-fluidite-listes-a23",
       "build": {
         "versionCode": 1003600,
