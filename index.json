@@ -307,6 +307,17 @@
       }
     },
     {
+      "name": "bug-14/12/26-demarrage-actions-playlists",
+      "build": {
+        "versionCode": 1012400,
+        "versionName": "0.6.24+124.1",
+        "branch": "bug-14/12/26-demarrage-actions-playlists",
+        "builtAt": "2026-12-14T18:13:44Z",
+        "url": "https://github.com/GPT-mobile-projects/orbit-audio-updates/releases/download/orbit-1012400/ORBIT-Audio-1012400-arm64.apk",
+        "sha256": "f96d2a4169dfc6958f1da7d3c1a36430e376b140c1719de9b3dfe788a0afe849"
+      }
+    },
+    {
       "name": "bug-30/11/26-fluidite-listes-a23",
       "build": {
         "versionCode": 1003600,
