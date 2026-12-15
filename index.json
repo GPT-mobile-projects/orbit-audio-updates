@@ -623,6 +623,17 @@
       }
     },
     {
+      "name": "feat-15/12/26-chronometre-worldwide",
+      "build": {
+        "versionCode": 1013100,
+        "versionName": "0.6.25+0",
+        "branch": "feat-15/12/26-chronometre-worldwide",
+        "builtAt": "2026-12-15T15:18:50Z",
+        "url": "https://github.com/GPT-mobile-projects/orbit-audio-updates/releases/download/orbit-1013100/ORBIT-Audio-1013100-arm64.apk",
+        "sha256": "cd41291eeea6cc907950177476fe903ced21c4c1b4d89b2fcfd1c9ede0691ce9"
+      }
+    },
+    {
       "name": "feat-15/12/26-exclusions-worldwide",
       "build": {
         "versionCode": 1013001,
