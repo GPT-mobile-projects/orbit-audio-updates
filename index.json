@@ -337,6 +337,17 @@
       }
     },
     {
+      "name": "bug-15/12/26-duree-file-worldwide",
+      "build": {
+        "versionCode": 1013200,
+        "versionName": "0.6.25+0",
+        "branch": "bug-15/12/26-duree-file-worldwide",
+        "builtAt": "2026-12-15T17:34:17Z",
+        "url": "https://github.com/GPT-mobile-projects/orbit-audio-updates/releases/download/orbit-1013200/ORBIT-Audio-1013200-arm64.apk",
+        "sha256": "f31ac81ed76c244803217eec8a0b49d99820de78002970a28cc7c8f849629c72"
+      }
+    },
+    {
       "name": "bug-15/12/26-import-playlists-sans-blocage",
       "build": {
         "versionCode": 1012700,
