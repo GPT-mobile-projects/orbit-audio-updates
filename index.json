@@ -331,12 +331,12 @@
     {
       "name": "bug-15/12/26-import-playlists-sans-blocage",
       "build": {
-        "versionCode": 1012600,
-        "versionName": "0.6.24+0",
+        "versionCode": 1012700,
+        "versionName": "0.6.24+1",
         "branch": "bug-15/12/26-import-playlists-sans-blocage",
-        "builtAt": "2026-12-15T08:46:59Z",
-        "url": "https://github.com/GPT-mobile-projects/orbit-audio-updates/releases/download/orbit-1012600/ORBIT-Audio-1012600-arm64.apk",
-        "sha256": "4f7fed7cb27fd3f52508a641134daa9afcc0e49cfce1796c4d9f089cf2a426c7"
+        "builtAt": "2026-12-15T09:40:57Z",
+        "url": "https://github.com/GPT-mobile-projects/orbit-audio-updates/releases/download/orbit-1012700/ORBIT-Audio-1012700-arm64.apk",
+        "sha256": "1b17e250a15f7c8d8f89d3896083f77bb87ce89706a3c5eaf931dd2a94aa771c"
       }
     },
     {
