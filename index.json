@@ -623,6 +623,17 @@
       }
     },
     {
+      "name": "feat-15/12/26-exclusions-worldwide",
+      "build": {
+        "versionCode": 1013001,
+        "versionName": "0.6.25+0",
+        "branch": "feat-15/12/26-exclusions-worldwide",
+        "builtAt": "2026-12-15T14:24:42Z",
+        "url": "https://github.com/GPT-mobile-projects/orbit-audio-updates/releases/download/orbit-1013001/ORBIT-Audio-1013001-arm64.apk",
+        "sha256": "9ee2692aa86f22c5b689d73fb865a8c88407f656a4324259ea6c0da1a1e7c05d"
+      }
+    },
+    {
       "name": "feat-28/11/26-gestion-playlists",
       "build": {
         "versionCode": 1002400,
