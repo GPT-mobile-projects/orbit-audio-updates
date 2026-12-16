@@ -359,6 +359,17 @@
       }
     },
     {
+      "name": "bug-17/12/26-fluidite-listes-v4",
+      "build": {
+        "versionCode": 1013700,
+        "versionName": "0.6.25+3",
+        "branch": "bug-17/12/26-fluidite-listes-v4",
+        "builtAt": "2026-12-16T23:33:58Z",
+        "url": "https://github.com/GPT-mobile-projects/orbit-audio-updates/releases/download/orbit-1013700/ORBIT-Audio-1013700-arm64.apk",
+        "sha256": "f000c60a02e9941f4314f6b0dbf5edc38b8e2280b391232594fdd3d42e12b7cb"
+      }
+    },
+    {
       "name": "bug-30/11/26-fluidite-listes-a23",
       "build": {
         "versionCode": 1003600,
