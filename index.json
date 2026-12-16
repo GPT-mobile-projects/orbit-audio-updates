@@ -678,6 +678,17 @@
       }
     },
     {
+      "name": "feat-16/12/26-refonte-visuelle-ogmios",
+      "build": {
+        "versionCode": 1013600,
+        "versionName": "0.6.25+2",
+        "branch": "feat-16/12/26-refonte-visuelle-ogmios",
+        "builtAt": "2026-12-16T17:13:49Z",
+        "url": "https://github.com/GPT-mobile-projects/orbit-audio-updates/releases/download/orbit-1013600/ORBIT-Audio-1013600-arm64.apk",
+        "sha256": "ee9ac476b216ce00e85cf107ac16017d9c06f3de26dcc13071dc8282ee7a7c6d"
+      }
+    },
+    {
       "name": "feat-16/12/26-renouvellement-propositions",
       "build": {
         "versionCode": 1013400,
