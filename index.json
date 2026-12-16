@@ -381,6 +381,17 @@
       }
     },
     {
+      "name": "ci-16/12/26-compteur-dev-global",
+      "build": {
+        "versionCode": 1013500,
+        "versionName": "0.6.25+1",
+        "branch": "ci-16/12/26-compteur-dev-global",
+        "builtAt": "2026-12-16T14:49:50Z",
+        "url": "https://github.com/GPT-mobile-projects/orbit-audio-updates/releases/download/orbit-1013500/ORBIT-Audio-1013500-arm64.apk",
+        "sha256": "619c883cea342b48df18b8474c152bb68e7a5d733857070a52cdc86264915ede"
+      }
+    },
+    {
       "name": "docs-03/12/26-version-developpement",
       "build": {
         "versionCode": 1006700,
