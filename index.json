@@ -667,6 +667,17 @@
       }
     },
     {
+      "name": "feat-16/12/26-renouvellement-propositions",
+      "build": {
+        "versionCode": 1013400,
+        "versionName": "0.6.25+0",
+        "branch": "feat-16/12/26-renouvellement-propositions",
+        "builtAt": "2026-12-16T10:29:53Z",
+        "url": "https://github.com/GPT-mobile-projects/orbit-audio-updates/releases/download/orbit-1013400/ORBIT-Audio-1013400-arm64.apk",
+        "sha256": "b62c9c744daf50a61daa6e349e8b6a1609eaab3fdb126297117ec5a993404409"
+      }
+    },
+    {
       "name": "feat-28/11/26-gestion-playlists",
       "build": {
         "versionCode": 1002400,
