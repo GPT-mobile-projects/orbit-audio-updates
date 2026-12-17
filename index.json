@@ -2,6 +2,14 @@
   "schema": 1,
   "stable": [
     {
+      "versionCode": 1013900,
+      "versionName": "0.6.26",
+      "branch": "main",
+      "builtAt": "2026-12-17T09:48:24Z",
+      "url": "https://github.com/GPT-mobile-projects/orbit-audio-updates/releases/download/orbit-1013900/ORBIT-Audio-1013900-arm64.apk",
+      "sha256": "d73e4db9c1f616bf85c6b066a0982c819f7d5bc833e20629a20486ef1ab46c5d"
+    },
+    {
       "versionCode": 1012802,
       "versionName": "0.6.25",
       "branch": "main",
