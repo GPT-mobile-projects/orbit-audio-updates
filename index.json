@@ -403,6 +403,17 @@
       }
     },
     {
+      "name": "dev/propositions-rapides",
+      "build": {
+        "versionCode": 1013800,
+        "versionName": "0.6.25+0",
+        "branch": "dev/propositions-rapides",
+        "builtAt": "2026-12-17T09:23:28Z",
+        "url": "https://github.com/GPT-mobile-projects/orbit-audio-updates/releases/download/orbit-1013800/ORBIT-Audio-1013800-arm64.apk",
+        "sha256": "5249405f6b80938899c13e89563274bebc236aafb9ba31f3797628f32cb99c70"
+      }
+    },
+    {
       "name": "docs-03/12/26-version-developpement",
       "build": {
         "versionCode": 1006700,
