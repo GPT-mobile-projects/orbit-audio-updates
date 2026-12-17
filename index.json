@@ -378,6 +378,17 @@
       }
     },
     {
+      "name": "bug-17/12/26-propositions-rapides",
+      "build": {
+        "versionCode": 1014000,
+        "versionName": "0.6.26+0",
+        "branch": "bug-17/12/26-propositions-rapides",
+        "builtAt": "2026-12-17T10:15:10Z",
+        "url": "https://github.com/GPT-mobile-projects/orbit-audio-updates/releases/download/orbit-1014000/ORBIT-Audio-1014000-arm64.apk",
+        "sha256": "d77da14d5405c12b8bd21d2f13f2b26cc3d1368d1172c1eac8c510ac507c92ec"
+      }
+    },
+    {
       "name": "bug-30/11/26-fluidite-listes-a23",
       "build": {
         "versionCode": 1003600,
