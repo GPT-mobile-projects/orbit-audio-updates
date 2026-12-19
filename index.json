@@ -389,6 +389,17 @@
       }
     },
     {
+      "name": "bug-19/12/26-renouvellement-propositions",
+      "build": {
+        "versionCode": 1014100,
+        "versionName": "0.6.26+1",
+        "branch": "bug-19/12/26-renouvellement-propositions",
+        "builtAt": "2026-12-19T14:39:58Z",
+        "url": "https://github.com/GPT-mobile-projects/orbit-audio-updates/releases/download/orbit-1014100/ORBIT-Audio-1014100-arm64.apk",
+        "sha256": "639c6a2a87eefcfea0d4043ba81bff1a6a0d017792ead44684107fd267a14cf9"
+      }
+    },
+    {
       "name": "bug-30/11/26-fluidite-listes-a23",
       "build": {
         "versionCode": 1003600,
