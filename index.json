@@ -785,6 +785,17 @@
       }
     },
     {
+      "name": "feat-23/12/26-reference-volume",
+      "build": {
+        "versionCode": 1014500,
+        "versionName": "0.6.26+5",
+        "branch": "feat-23/12/26-reference-volume",
+        "builtAt": "2026-12-23T14:09:59Z",
+        "url": "https://github.com/GPT-mobile-projects/orbit-audio-updates/releases/download/orbit-1014500/ORBIT-Audio-1014500-arm64.apk",
+        "sha256": "70b2f7dd8acbc909ae47b2f73c9e302ea3741dac7626a4b1806401c333af982c"
+      }
+    },
+    {
       "name": "feat-28/11/26-gestion-playlists",
       "build": {
         "versionCode": 1002400,
