@@ -774,6 +774,17 @@
       }
     },
     {
+      "name": "feat-23/12/26-modes-lecture-collection",
+      "build": {
+        "versionCode": 1014400,
+        "versionName": "0.6.26+4",
+        "branch": "feat-23/12/26-modes-lecture-collection",
+        "builtAt": "2026-12-23T10:56:52Z",
+        "url": "https://github.com/GPT-mobile-projects/orbit-audio-updates/releases/download/orbit-1014400/ORBIT-Audio-1014400-arm64.apk",
+        "sha256": "34d1b166c948fcfca5513eac6824b547d361ebaf4f5e6c8e05145b16c0567216"
+      }
+    },
+    {
       "name": "feat-28/11/26-gestion-playlists",
       "build": {
         "versionCode": 1002400,
