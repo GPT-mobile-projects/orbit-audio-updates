@@ -796,6 +796,17 @@
       }
     },
     {
+      "name": "feat-23/12/26-relance-analyse-volume",
+      "build": {
+        "versionCode": 1014600,
+        "versionName": "0.6.26+6",
+        "branch": "feat-23/12/26-relance-analyse-volume",
+        "builtAt": "2026-12-23T15:07:53Z",
+        "url": "https://github.com/GPT-mobile-projects/orbit-audio-updates/releases/download/orbit-1014600/ORBIT-Audio-1014600-arm64.apk",
+        "sha256": "22ae64f9408c0ac1788b59ca94cd36cb8b8e860b9e1b8f47e2c4b24dc70106ca"
+      }
+    },
+    {
       "name": "feat-28/11/26-gestion-playlists",
       "build": {
         "versionCode": 1002400,
