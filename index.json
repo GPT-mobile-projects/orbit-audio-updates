@@ -815,6 +815,17 @@
       }
     },
     {
+      "name": "feat-25/12/26-propositions-a-classer",
+      "build": {
+        "versionCode": 1014801,
+        "versionName": "0.6.27+0",
+        "branch": "feat-25/12/26-propositions-a-classer",
+        "builtAt": "2026-12-25T11:51:01Z",
+        "url": "https://github.com/GPT-mobile-projects/orbit-audio-updates/releases/download/orbit-1014801/ORBIT-Audio-1014801-arm64.apk",
+        "sha256": "88151820ec47d4a798e19361e21453efc7254718755058188bcd884a7aa1176e"
+      }
+    },
+    {
       "name": "feat-28/11/26-gestion-playlists",
       "build": {
         "versionCode": 1002400,
