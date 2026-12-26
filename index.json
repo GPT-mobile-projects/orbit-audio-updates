@@ -408,6 +408,17 @@
       }
     },
     {
+      "name": "bug-26/12/26-arret-android",
+      "build": {
+        "versionCode": 1014900,
+        "versionName": "0.6.27+1",
+        "branch": "bug-26/12/26-arret-android",
+        "builtAt": "2026-12-26T20:32:54Z",
+        "url": "https://github.com/GPT-mobile-projects/orbit-audio-updates/releases/download/orbit-1014900/ORBIT-Audio-1014900-arm64.apk",
+        "sha256": "fc1e3065098446ed4106f0654bd7ca910d11c45e1c5d9b07979aa14e1b4e4ace"
+      }
+    },
+    {
       "name": "bug-30/11/26-fluidite-listes-a23",
       "build": {
         "versionCode": 1003600,
