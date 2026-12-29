@@ -419,6 +419,17 @@
       }
     },
     {
+      "name": "bug-29/12/26-albums-par-dossier",
+      "build": {
+        "versionCode": 1015100,
+        "versionName": "0.6.27+3",
+        "branch": "bug-29/12/26-albums-par-dossier",
+        "builtAt": "2026-12-29T13:33:40Z",
+        "url": "https://github.com/GPT-mobile-projects/orbit-audio-updates/releases/download/orbit-1015100/ORBIT-Audio-1015100-arm64.apk",
+        "sha256": "ea17d8515b7a7e7429ef3239d3cc0a26bcbf226d7d871634d7208ed330b1163c"
+      }
+    },
+    {
       "name": "bug-30/11/26-fluidite-listes-a23",
       "build": {
         "versionCode": 1003600,
