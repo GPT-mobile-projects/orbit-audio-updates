@@ -122,6 +122,17 @@
       }
     },
     {
+      "name": "bug-01/01/27-fluidite-propositions",
+      "build": {
+        "versionCode": 1015300,
+        "versionName": "0.6.27+5",
+        "branch": "bug-01/01/27-fluidite-propositions",
+        "builtAt": "2027-01-01T12:02:24Z",
+        "url": "https://github.com/GPT-mobile-projects/orbit-audio-updates/releases/download/orbit-1015300/ORBIT-Audio-1015300-arm64.apk",
+        "sha256": "014713b5a6f3c8743b62df16700a5efa49f17fa42172da8b0a59a48ca05a6b8c"
+      }
+    },
+    {
       "name": "bug-01/12/26-ocr-listes-vinyle",
       "build": {
         "versionCode": 1004600,
